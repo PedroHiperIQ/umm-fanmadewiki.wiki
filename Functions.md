@@ -1,8 +1,9 @@
+# Online Functions
 ## send(message)
 * Sends `message` to the other connected player in online multiplayer.
   * `message` The message string to send
 
-
+# Other Functions
 ## characterResize(character, size)
 * Sets the `character` scale to `size`
   * `character` The character to resize `"boyfriend"` or `"dad"`
