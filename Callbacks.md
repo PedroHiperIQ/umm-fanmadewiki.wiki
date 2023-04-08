@@ -16,4 +16,4 @@ Called when the game ends
 Called when the result screen shows up
 
 ## onResultStats(left: table, right: table)
-*<i don't know also bc tables suck to document>
+* <tables suck to document,gonna do when they fix it>
