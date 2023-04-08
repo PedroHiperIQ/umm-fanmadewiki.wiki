@@ -1,8 +1,8 @@
-* # **Hosting** 
+### **Hosting** 
 * True if you are hosting in online multiplayer, false if not.
-* # **leftSide** 
+### **leftSide** 
 * True if you are the opponent,and false if not.
-* # **localPlay** 
+### **localPlay** 
 * True if you are in local multiplayer,and false if not.
-* # **onlinePlay** 
+### **onlinePlay** 
 * True if you are in online multiplayer,and false if not
