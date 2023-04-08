@@ -3,7 +3,7 @@
   * `message` The message string to send
 
 
-## characterRezise(character, size)
+## characterResize(character, size)
 * Sets the `character` scale to `size`
   * `character` The character to resize `"boyfriend"` or `"dad"`
   * `size` The size you want for the character
